@@ -65,7 +65,6 @@ Patch29:	blender-5.2.3-cmake-install-depends.patch
 BuildRequires:	opensubdiv-devel
 %endif
 BuildRequires:	ninja
-BuildRequires:	clang
 BuildRequires:	cmake >= 2.8
 BuildRequires:	pkgconfig(audaspace)
 BuildRequires:	cmake(pugixml)
